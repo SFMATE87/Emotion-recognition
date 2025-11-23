@@ -1,5 +1,5 @@
 ÉRZELEM FELISMERŐ PROJEKT
-===================================================================================================================
+===========================================================================
 
 LEÍRÁS
 ======
@@ -34,13 +34,13 @@ HASZNÁLAT
 
 - Kilépés: A program futása közben kattints a videó ablakra, majd nyomd meg a 'q' billentyűt a leállításhoz.
 
-===================================================================================================================
+===========================================================================
 FONTOS MEGJEGYZÉSEK:
 - Az első indításkor a DeepFace letölti a szükséges mesterséges intelligencia modelleket (ezek szükségesek a program futtatásához). Ez eltarthat néhány percig!
 - Győződj meg arról hogy a készüléken működő kamera van és ez be van kapcsolva.
 - Győződj meg arról hogy megfelelő az arcod megvilágítása (jól látható és egyenletesen világított).
 - A program leállításához kattints a videó ablakra, majd nyomd meg a 'q' billentyűt.
 
-===================================================================================================================
+===========================================================================
 
 Késztítette: Simon-Fiala Máté Tibor
